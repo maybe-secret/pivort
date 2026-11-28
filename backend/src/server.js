@@ -57,7 +57,7 @@ process.on("SIGINT", () => {
     shutdownServer("SIGINT");
 });
 
-// Handle process termination [for container]
+// Handle process termination [for containers eg: Docker]
 process.on("SIGTERM", () => {
     shutdownServer("SIGTERM");
 })
